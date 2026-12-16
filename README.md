@@ -26,5 +26,6 @@ Utilizei o visual Indicador para comparar a soma dos valores realizados por todo
 
 Utilizei o visual Azure Maps para apresentar geograficamente as cidades com maiores valores de vendas.
 
-<img width="1308" height="735" alt="image" src="https://github.com/user-attachments/assets/7f2dfed8-2cdf-4458-9f6a-d7046b8f81ae" />
+<img width="1310" height="738" alt="image" src="https://github.com/user-attachments/assets/f3ba9f8c-6edd-43ee-aef3-3805b8fa29ba" />
+
 
